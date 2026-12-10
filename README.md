@@ -2,6 +2,8 @@
 
 A FastMCP server wrapping the [Google Health API v4](https://developers.google.com/health) using `google-api-python-client`.
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/arghhjayy-ghealth-mcp-server-hkq2q8?v=f497af0f3405251db4b6a0c1dbb5e605)](https://m8ven.ai/mcp/arghhjayy-ghealth-mcp-server-hkq2q8?s=readme)
+
 ## Prerequisites
 
 1. Python 3.11+ and [`uv`](https://docs.astral.sh/uv/).
